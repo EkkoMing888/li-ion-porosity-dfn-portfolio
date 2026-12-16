@@ -1,0 +1,32 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+~$*
+
+# Third-party raw datasets & large binary measurements (keep README.md only)
+data/raw/*
+!data/raw/README.md
+*.mpt
+*.mpr
+*.zip
+*.7z
+
+# Local scratch & private notes
+*.local.md
+*.local.*
+_local/
